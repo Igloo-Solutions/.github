@@ -15,4 +15,4 @@
 
 PACT will be open source under the AGPL-3.0. **The source code is opening soon.**
 
-Questions? Write to [hello@pactcontext.com](mailto:hello@pactcontext.com).
+See how it works at [pactcontext.com](https://pactcontext.com). Questions? Write to [hello@pactcontext.com](mailto:hello@pactcontext.com).
